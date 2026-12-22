@@ -1046,9 +1046,9 @@ function drawLab(){
  labCam.position.set(0,0,2400);labCam.updateProjectionMatrix()
  const theta=state.hour*TAU/24
  globe.position.set(x,h-y,0);globe.scale.setScalar(r)
- globe.rotation.set(PI/2,-3.5,m?0:theta,'ZXY')
+ globe.rotation.set(PI/2,m?-3.5:-3.5+PI,m?0:theta,'ZXY')
  clouds.rotation.y=m?0:.055*Math.sin(theta)
- lightDir.value.set(.66,.32,.86).normalize()
+ lightDir.value.set(m?.66:.88,m?.32:.05,m?.86:.47).normalize()
  moon.visible=bulge.visible=true;sun.visible=m
  moon.position.set(mx,h-my,0);moon.scale.setScalar(h*(m?.059:.116)/.208)
  moon.rotation.y=m?-state.phase:0
@@ -1079,7 +1079,7 @@ function skyOverlay({w,h,x,y,r,rx,ry,mx,my}){
    label('落潮',x+54,y+sign*.42*h,white,27,'point')
   }
   label('月球',mx,my+h*.169,white,23)
-  const t=state.hour*TAU/24,dx=Math.cos(t),dy=-Math.sin(t)
+  const t=state.hour*TAU/24,dx=-Math.cos(t),dy=Math.sin(t)
   const ox=x+r*dx,oy=y+r*dy
   out+=`<g id="observer" transform="translate(${ox},${oy})" fill="#ffad3d" stroke="#542900" stroke-width="2"><circle r="23" fill="#ff9b2540" stroke="#ffd78c"/><circle cy="-12" r="7"/><path d="M-13 -4L0 0L13 -4M0 0V7M-8 17L0 6L8 17" stroke="#ffc158" stroke-width="6" stroke-linecap="round" fill="none"/></g>`
   label('观测点',x+.566*r*dx,y+.566*r*dy,amber,22)
