@@ -165,8 +165,8 @@ th:first-child{width:10rem}thead th{font-weight:600;background:#d1eef214}thead t
 td button{width:94%}.note{color:var(--sub);font-size:calc(1.6rem * var(--font))}
 .hero,.opening,#pin,#coverfs{position:absolute}
 #cover{transition:opacity .6s}
-.hero{top:23.5%;left:61%;width:53.1rem;text-align:center}
-.hero h1{font-size:5.3rem;letter-spacing:.3rem;text-shadow:0 .2rem 2.3rem #4ac0df42}
+.hero{top:23.5%;left:74.83%;transform:translateX(-50%);text-align:center;white-space:nowrap}
+.hero h1{font-size:5.3rem;letter-spacing:.3rem;text-shadow:0 .2rem 2.3rem #4ac0df42;white-space:nowrap}
 .hero h1 span{color:#97c9da;font-weight:400;letter-spacing:0}
 .hero .sub{font-size:2.7rem;letter-spacing:.3rem;color:#cfe6f0;margin-top:1.2rem;font-weight:500}
 .hero p{font-size:2.4rem;letter-spacing:.5rem;color:#f3ce8c;margin-top:1.4rem}
@@ -253,14 +253,19 @@ body:not(.intro) #cover{display:none}
 #foot{z-index:5}
 
 
-.page3 .comparison{flex:1.45}
+.page3 .comparison{flex:1.25}
+.page3 .banks{flex:0 0 auto;justify-content:flex-start;gap:1.8rem}
 #sitecard{gap:1.3rem}
 .page3 .scores{padding:1.3rem 1.8rem}
 .page3 .scores h4{margin-bottom:.6rem}
 .page3 .key{min-height:5rem;font-size:2rem}
 .page3 .judgment .key{font-size:1.8rem}
-.page4 .routes button{height:4.7rem;font-size:1.8rem}
-.page4 .routebox{gap:1.2rem}
+.page4 article{gap:.8rem}
+.page4 .box{gap:.8rem;padding:1.2rem 1.5rem}
+.page4 .choices button{height:4.9rem}
+.page4 .routes button{height:4rem;font-size:1.75rem}
+.page4 .routebox{gap:.8rem}
+.page4 .badge{height:6rem;flex:none}
 .photobox img{animation:photoIn .22s ease-out}
 @keyframes photoIn{from{opacity:.35;transform:translateX(1rem)}}
 
